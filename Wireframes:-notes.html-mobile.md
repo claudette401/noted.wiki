@@ -1,1 +1,1 @@
-![](https://github.com/claudette401/capstoneMeta/blob/master/images/NOTED_mobile_wireframe.png)
+![](https://github.com/claudette401/capstoneMeta/blob/master/images/NOTED_xs_wireframe.png)
