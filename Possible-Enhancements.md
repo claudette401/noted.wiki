@@ -1,0 +1,1 @@
+* creating a short index code for each URL which can be referenced in a paper journal (@345c5)
